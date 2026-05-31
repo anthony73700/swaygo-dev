@@ -1,0 +1,75 @@
+[2026-05-20 01:04:43] ════════════════════════════════════════
+[2026-05-20 01:04:43] Security check starting
+[2026-05-20 01:04:43] ════════════════════════════════════════
+[2026-05-20 01:04:43] ── pip-audit
+[2026-05-20 01:04:45]   OK — no known vulnerabilities
+[2026-05-20 01:04:45] ── manage.py check --deploy
+[2026-05-20 01:04:46]   OK — no issues
+[2026-05-20 01:04:46] ── .env permissions
+[2026-05-20 01:04:46]   OK — 600
+[2026-05-20 01:04:46] ── fail2ban jails
+[2026-05-20 01:04:46]   sshd: UNAVAILABLE
+[2026-05-20 01:04:46]   swaygo-login: UNAVAILABLE
+[2026-05-20 01:04:46]   swaygo-scan: UNAVAILABLE
+[2026-05-20 01:04:46]   swaygo-probe: UNAVAILABLE
+[2026-05-20 01:04:46]   nginx-http-auth: UNAVAILABLE
+[2026-05-20 01:04:47]   nginx-botsearch: UNAVAILABLE
+[2026-05-20 01:04:47] ── Django errors (last 24h)
+[2026-05-20 01:04:47]   OK — no ERROR entries in last 24h
+[2026-05-20 01:04:47] ════════════════════════════════════════
+[2026-05-20 01:04:47] Result: ALL CHECKS PASSED
+[2026-05-20 01:04:47] ════════════════════════════════════════
+[2026-05-20 01:05:15] ════════════════════════════════════════
+[2026-05-20 01:05:15] Security check starting
+[2026-05-20 01:05:15] ════════════════════════════════════════
+[2026-05-20 01:05:15] ── pip-audit
+[2026-05-20 01:05:16]   OK — no known vulnerabilities
+[2026-05-20 01:05:16] ── manage.py check --deploy
+[2026-05-20 01:05:16]   OK — no issues
+[2026-05-20 01:05:16] ── .env permissions
+[2026-05-20 01:05:16]   OK — 600
+[2026-05-20 01:05:16] ── fail2ban jails
+[2026-05-20 01:05:17]   sshd:    |- Currently banned:	19
+   |- Total banned:	517
+[2026-05-20 01:05:17]   swaygo-login:    |- Currently banned:	0
+   |- Total banned:	0
+[2026-05-20 01:05:17]   swaygo-scan:    |- Currently banned:	10
+   |- Total banned:	36
+[2026-05-20 01:05:17]   swaygo-probe:    |- Currently banned:	2
+   |- Total banned:	2
+[2026-05-20 01:05:17]   nginx-http-auth:    |- Currently banned:	0
+   |- Total banned:	0
+[2026-05-20 01:05:17]   nginx-botsearch:    |- Currently banned:	2
+   |- Total banned:	7
+[2026-05-20 01:05:17] ── Django errors (last 24h)
+[2026-05-20 01:05:17]   OK — no ERROR entries in last 24h
+[2026-05-20 01:05:17] ════════════════════════════════════════
+[2026-05-20 01:05:17] Result: ALL CHECKS PASSED
+[2026-05-20 01:05:17] ════════════════════════════════════════
+[2026-05-25 08:00:01] ════════════════════════════════════════
+[2026-05-25 08:00:01] Security check starting
+[2026-05-25 08:00:01] ════════════════════════════════════════
+[2026-05-25 08:00:01] ── pip-audit
+[2026-05-25 08:00:03]   OK — no known vulnerabilities
+[2026-05-25 08:00:03] ── manage.py check --deploy
+[2026-05-25 08:00:04]   OK — no issues
+[2026-05-25 08:00:04] ── .env permissions
+[2026-05-25 08:00:04]   OK — 600
+[2026-05-25 08:00:04] ── fail2ban jails
+[2026-05-25 08:00:05]   sshd:    |- Currently banned:	19
+   |- Total banned:	1674
+[2026-05-25 08:00:05]   swaygo-login:    |- Currently banned:	0
+   |- Total banned:	0
+[2026-05-25 08:00:05]   swaygo-scan:    |- Currently banned:	2
+   |- Total banned:	40
+[2026-05-25 08:00:05]   swaygo-probe:    |- Currently banned:	9
+   |- Total banned:	9
+[2026-05-25 08:00:05]   nginx-http-auth:    |- Currently banned:	0
+   |- Total banned:	0
+[2026-05-25 08:00:05]   nginx-botsearch:    |- Currently banned:	0
+   |- Total banned:	7
+[2026-05-25 08:00:05] ── Django errors (last 24h)
+[2026-05-25 08:00:05]   OK — no ERROR entries in last 24h
+[2026-05-25 08:00:05] ════════════════════════════════════════
+[2026-05-25 08:00:05] Result: ALL CHECKS PASSED
+[2026-05-25 08:00:05] ════════════════════════════════════════
